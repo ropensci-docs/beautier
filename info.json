@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "65d927cd4a7a2352e2740f32eb8bf646110e86d2",
+    "author": "Claude <noreply@anthropic.com>",
+    "time": "2026-12-07T17:00:06Z",
+    "files": 1,
+    "merge": false,
+    "message": "Enable two skipped RLN + MRCA operator tests\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01HqNMsddEGGk9sc57iNHc7h\n"
+  },
+  "repo": "https://github.com/ropensci/beautier",
+  "pkg": "beautier",
+  "time": "2026-12-07T17:26:28Z"
+}
