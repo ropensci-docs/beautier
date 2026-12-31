@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "3758aa02cdba5ff7d21d5d8b779b34e9d24fb951",
+    "author": "Richel Bilderbeek <richel@richelbilderbeek.nl>",
+    "time": "2026-12-30T21:37:32Z",
+    "files": 9,
+    "merge": false,
+    "message": "Add a Zensical website, with a Requirements page\n\nThe requirements include 100% code coverage.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01HqNMsdJUu7yNEEu6BHP6Wb\n"
+  },
+  "repo": "https://github.com/ropensci/beautier",
+  "pkg": "beautier",
+  "time": "2026-12-31T01:26:13Z"
+}
